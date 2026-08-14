@@ -1,38 +1,166 @@
-.App {
+.app {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #172033;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.app-dark {
+  background: #121722;
+  color: #eef3fb;
+}
+
+.page-header {
+  align-items: center;
+  background: #ffffff;
+  border-bottom: 1px solid #dfe6f1;
+  display: flex;
+  justify-content: space-between;
+  padding: 28px clamp(18px, 4vw, 56px);
+}
+
+.app-dark .page-header {
+  background: #1a2230;
+  border-color: #2b3648;
+}
+
+.eyebrow {
+  color: #46705f;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+.app-dark .eyebrow {
+  color: #8fd0b4;
+}
+
+.page-header h1 {
+  font-size: clamp(1.45rem, 2.5vw, 2.25rem);
+  font-weight: 750;
+  margin: 0;
+}
+
+.theme-toggle {
+  align-items: center;
+  background: #23314a;
+  border: 0;
+  border-radius: 999px;
+  color: #ffffff;
+  display: inline-flex;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+.app-dark .theme-toggle {
+  background: #f6c84f;
+  color: #1b2230;
+}
+
+.content-wrap {
+  padding-bottom: 40px;
+  padding-top: 28px;
+}
+
+.toolbar {
+  background: #ffffff;
+  border: 1px solid #dfe6f1;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.app-dark .toolbar {
+  background: #1a2230;
+  border-color: #2b3648;
+}
+
+.app-dark .form-label {
+  color: #dce6f5;
+}
+
+.reset-button {
+  align-items: center;
+  display: inline-flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.summary-bar {
+  background: #eaf1f8;
+  border: 1px solid #d5e0ed;
+  border-radius: 8px;
+  font-weight: 650;
+  line-height: 1.7;
+  margin: 18px 0;
+  padding: 14px 18px;
+}
+
+.app-dark .summary-bar {
+  background: #202a39;
+  border-color: #2b3648;
+}
+
+.attendance-table {
+  background: #ffffff;
+  border: 1px solid #dfe6f1;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.attendance-table th {
+  background: #223049;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.attendance-table td,
+.attendance-table th {
+  padding: 14px 16px;
+}
+
+.app-dark .attendance-table {
+  --bs-table-bg: #1a2230;
+  --bs-table-border-color: #2b3648;
+  --bs-table-color: #eef3fb;
+  --bs-table-hover-bg: #223049;
+  --bs-table-hover-color: #ffffff;
+}
+
+.status-button {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  padding: 0;
+}
+
+.status-button .badge {
+  cursor: pointer;
+  font-size: 0.82rem;
+  padding: 8px 10px;
+}
+
+.status-button:focus-visible {
+  outline: 3px solid #8fb9ff;
+  outline-offset: 3px;
+}
+
+.empty-state {
+  color: #65748a;
+  font-weight: 600;
+  padding: 28px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app-dark .empty-state {
+  color: #a9b7ca;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+@media (max-width: 576px) {
+  .page-header {
+    align-items: flex-start;
+    gap: 16px;
   }
 }
